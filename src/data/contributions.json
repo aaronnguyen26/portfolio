@@ -1355,14 +1355,14 @@
       "col": 27,
       "row": 4,
       "date": "2026-06-11",
-      "level": 4,
+      "level": 3,
       "tooltip": "36 contributions on 2026-06-11"
     },
     {
       "col": 27,
       "row": 5,
       "date": "2026-06-12",
-      "level": 4,
+      "level": 3,
       "tooltip": "37 contributions on 2026-06-12"
     },
     {
@@ -1397,14 +1397,14 @@
       "col": 28,
       "row": 3,
       "date": "2026-06-17",
-      "level": 2,
+      "level": 1,
       "tooltip": "13 contributions on 2026-06-17"
     },
     {
       "col": 28,
       "row": 4,
       "date": "2026-06-18",
-      "level": 3,
+      "level": 2,
       "tooltip": "22 contributions on 2026-06-18"
     },
     {
@@ -1460,21 +1460,21 @@
       "col": 29,
       "row": 5,
       "date": "2026-06-26",
-      "level": 3,
+      "level": 2,
       "tooltip": "22 contributions on 2026-06-26"
     },
     {
       "col": 29,
       "row": 6,
       "date": "2026-06-27",
-      "level": 3,
+      "level": 2,
       "tooltip": "22 contributions on 2026-06-27"
     },
     {
       "col": 30,
       "row": 0,
       "date": "2026-06-28",
-      "level": 3,
+      "level": 2,
       "tooltip": "23 contributions on 2026-06-28"
     },
     {
@@ -1516,7 +1516,7 @@
       "col": 30,
       "row": 6,
       "date": "2026-07-04",
-      "level": 2,
+      "level": 1,
       "tooltip": "14 contributions on 2026-07-04"
     },
     {
@@ -1684,7 +1684,7 @@
       "col": 34,
       "row": 2,
       "date": "2026-07-28",
-      "level": 3,
+      "level": 2,
       "tooltip": "29 contributions on 2026-07-28"
     },
     {
@@ -1978,14 +1978,14 @@
       "col": 40,
       "row": 2,
       "date": "2026-09-08",
-      "level": 2,
+      "level": 1,
       "tooltip": "14 contributions on 2026-09-08"
     },
     {
       "col": 40,
       "row": 3,
       "date": "2026-09-09",
-      "level": 3,
+      "level": 2,
       "tooltip": "21 contributions on 2026-09-09"
     },
     {
@@ -2097,7 +2097,7 @@
       "col": 42,
       "row": 5,
       "date": "2026-09-25",
-      "level": 2,
+      "level": 1,
       "tooltip": "12 contributions on 2026-09-25"
     },
     {
@@ -2161,35 +2161,35 @@
       "row": 0,
       "date": "2026-10-04",
       "level": 2,
-      "tooltip": "15 contributions on 2026-10-04"
+      "tooltip": "21 contributions on 2026-10-04"
     },
     {
       "col": 44,
       "row": 1,
       "date": "2026-10-05",
-      "level": 2,
-      "tooltip": "16 contributions on 2026-10-05"
+      "level": 3,
+      "tooltip": "31 contributions on 2026-10-05"
     },
     {
       "col": 44,
       "row": 2,
       "date": "2026-10-06",
       "level": 1,
-      "tooltip": "7 contributions on 2026-10-06"
+      "tooltip": "14 contributions on 2026-10-06"
     },
     {
       "col": 44,
       "row": 3,
       "date": "2026-10-07",
-      "level": 1,
-      "tooltip": "10 contributions on 2026-10-07"
+      "level": 2,
+      "tooltip": "20 contributions on 2026-10-07"
     },
     {
       "col": 44,
       "row": 4,
       "date": "2026-10-08",
-      "level": 1,
-      "tooltip": "8 contributions on 2026-10-08"
+      "level": 2,
+      "tooltip": "16 contributions on 2026-10-08"
     },
     {
       "col": 44,
@@ -2202,14 +2202,14 @@
       "col": 44,
       "row": 6,
       "date": "2026-10-10",
-      "level": 4,
-      "tooltip": "36 contributions on 2026-10-10"
+      "level": 3,
+      "tooltip": "40 contributions on 2026-10-10"
     },
     {
       "col": 45,
       "row": 0,
       "date": "2026-10-11",
-      "level": 4,
+      "level": 3,
       "tooltip": "40 contributions on 2026-10-11"
     },
     {
@@ -2252,7 +2252,7 @@
       "row": 6,
       "date": "2026-10-17",
       "level": 1,
-      "tooltip": "8 contributions on 2026-10-17"
+      "tooltip": "9 contributions on 2026-10-17"
     },
     {
       "col": 46,
@@ -2273,7 +2273,7 @@
       "row": 2,
       "date": "2026-10-20",
       "level": 1,
-      "tooltip": "5 contributions on 2026-10-20"
+      "tooltip": "6 contributions on 2026-10-20"
     },
     {
       "col": 46,
@@ -2294,7 +2294,7 @@
       "row": 5,
       "date": "2026-10-23",
       "level": 1,
-      "tooltip": "3 contributions on 2026-10-23"
+      "tooltip": "5 contributions on 2026-10-23"
     },
     {
       "col": 46,
@@ -2308,98 +2308,98 @@
       "row": 0,
       "date": "2026-10-25",
       "level": 1,
-      "tooltip": "1 contribution on 2026-10-25"
+      "tooltip": "2 contributions on 2026-10-25"
     },
     {
       "col": 47,
       "row": 1,
       "date": "2026-10-26",
       "level": 1,
-      "tooltip": "4 contributions on 2026-10-26"
+      "tooltip": "8 contributions on 2026-10-26"
     },
     {
       "col": 47,
       "row": 2,
       "date": "2026-10-27",
       "level": 1,
-      "tooltip": "2 contributions on 2026-10-27"
+      "tooltip": "4 contributions on 2026-10-27"
     },
     {
       "col": 47,
       "row": 3,
       "date": "2026-10-28",
       "level": 1,
-      "tooltip": "3 contributions on 2026-10-28"
+      "tooltip": "6 contributions on 2026-10-28"
     },
     {
       "col": 47,
       "row": 4,
       "date": "2026-10-29",
       "level": 1,
-      "tooltip": "1 contribution on 2026-10-29"
+      "tooltip": "2 contributions on 2026-10-29"
     },
     {
       "col": 47,
       "row": 5,
       "date": "2026-10-30",
       "level": 1,
-      "tooltip": "7 contributions on 2026-10-30"
+      "tooltip": "14 contributions on 2026-10-30"
     },
     {
       "col": 47,
       "row": 6,
       "date": "2026-10-31",
       "level": 1,
-      "tooltip": "5 contributions on 2026-10-31"
+      "tooltip": "10 contributions on 2026-10-31"
     },
     {
       "col": 48,
       "row": 0,
       "date": "2026-11-01",
       "level": 1,
-      "tooltip": "1 contribution on 2026-11-01"
+      "tooltip": "2 contributions on 2026-11-01"
     },
     {
       "col": 48,
       "row": 1,
       "date": "2026-11-02",
       "level": 1,
-      "tooltip": "7 contributions on 2026-11-02"
+      "tooltip": "14 contributions on 2026-11-02"
     },
     {
       "col": 48,
       "row": 2,
       "date": "2026-11-03",
       "level": 2,
-      "tooltip": "13 contributions on 2026-11-03"
+      "tooltip": "27 contributions on 2026-11-03"
     },
     {
       "col": 48,
       "row": 3,
       "date": "2026-11-04",
       "level": 1,
-      "tooltip": "3 contributions on 2026-11-04"
+      "tooltip": "6 contributions on 2026-11-04"
     },
     {
       "col": 48,
       "row": 4,
       "date": "2026-11-05",
       "level": 1,
-      "tooltip": "4 contributions on 2026-11-05"
+      "tooltip": "8 contributions on 2026-11-05"
     },
     {
       "col": 48,
       "row": 5,
       "date": "2026-11-06",
       "level": 1,
-      "tooltip": "1 contribution on 2026-11-06"
+      "tooltip": "2 contributions on 2026-11-06"
     },
     {
       "col": 48,
       "row": 6,
       "date": "2026-11-07",
       "level": 1,
-      "tooltip": "4 contributions on 2026-11-07"
+      "tooltip": "8 contributions on 2026-11-07"
     },
     {
       "col": 49,
@@ -2413,14 +2413,14 @@
       "row": 1,
       "date": "2026-11-09",
       "level": 1,
-      "tooltip": "2 contributions on 2026-11-09"
+      "tooltip": "4 contributions on 2026-11-09"
     },
     {
       "col": 49,
       "row": 2,
       "date": "2026-11-10",
       "level": 1,
-      "tooltip": "1 contribution on 2026-11-10"
+      "tooltip": "2 contributions on 2026-11-10"
     },
     {
       "col": 49,
@@ -2455,7 +2455,7 @@
       "row": 0,
       "date": "2026-11-15",
       "level": 1,
-      "tooltip": "1 contribution on 2026-11-15"
+      "tooltip": "2 contributions on 2026-11-15"
     },
     {
       "col": 50,
@@ -2476,14 +2476,14 @@
       "row": 3,
       "date": "2026-11-18",
       "level": 1,
-      "tooltip": "5 contributions on 2026-11-18"
+      "tooltip": "10 contributions on 2026-11-18"
     },
     {
       "col": 50,
       "row": 4,
       "date": "2026-11-19",
       "level": 1,
-      "tooltip": "6 contributions on 2026-11-19"
+      "tooltip": "12 contributions on 2026-11-19"
     },
     {
       "col": 50,
@@ -2496,15 +2496,15 @@
       "col": 50,
       "row": 6,
       "date": "2026-11-21",
-      "level": 3,
-      "tooltip": "29 contributions on 2026-11-21"
+      "level": 4,
+      "tooltip": "58 contributions on 2026-11-21"
     },
     {
       "col": 51,
       "row": 0,
       "date": "2026-11-22",
       "level": 1,
-      "tooltip": "4 contributions on 2026-11-22"
+      "tooltip": "8 contributions on 2026-11-22"
     },
     {
       "col": 51,
@@ -2538,8 +2538,8 @@
       "col": 51,
       "row": 5,
       "date": "2026-11-27",
-      "level": 0,
-      "tooltip": "0 contributions on 2026-11-27"
+      "level": 1,
+      "tooltip": "4 contributions on 2026-11-27"
     },
     {
       "col": 51,
@@ -2566,8 +2566,15 @@
       "col": 52,
       "row": 2,
       "date": "2026-12-01",
+      "level": 1,
+      "tooltip": "11 contributions on 2026-12-01"
+    },
+    {
+      "col": 52,
+      "row": 3,
+      "date": "2026-12-02",
       "level": 0,
-      "tooltip": "0 contributions on 2026-12-01"
+      "tooltip": "0 contributions on 2026-12-02"
     }
   ],
   "months": [
@@ -2624,5 +2631,5 @@
       "col": 48
     }
   ],
-  "total": "821"
+  "total": "995"
 }
