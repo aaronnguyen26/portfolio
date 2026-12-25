@@ -2582,6 +2582,13 @@
       "date": "2026-12-24",
       "level": 0,
       "tooltip": "0 contributions on 2026-12-24"
+    },
+    {
+      "col": 52,
+      "row": 5,
+      "date": "2026-12-25",
+      "level": 0,
+      "tooltip": "0 contributions on 2026-12-25"
     }
   ],
   "months": [
