@@ -2581,14 +2581,21 @@
       "row": 4,
       "date": "2026-12-31",
       "level": 1,
-      "tooltip": "1 contribution on 2026-12-31"
+      "tooltip": "2 contributions on 2026-12-31"
     },
     {
       "col": 52,
       "row": 5,
       "date": "2027-01-01",
+      "level": 2,
+      "tooltip": "21 contributions on 2027-01-01"
+    },
+    {
+      "col": 52,
+      "row": 6,
+      "date": "2027-01-02",
       "level": 0,
-      "tooltip": "0 contributions on 2027-01-01"
+      "tooltip": "0 contributions on 2027-01-02"
     }
   ],
   "months": [
@@ -2645,5 +2652,5 @@
       "col": 49
     }
   ],
-  "total": "1011"
+  "total": "1033"
 }
